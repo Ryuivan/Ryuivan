@@ -1,0 +1,6 @@
+node_modules/
+png/
+out/
+# Generated from the GitHub API; may contain private-repo details.
+assets/gh.json
+assets/metrics.json

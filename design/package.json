@@ -1,0 +1,19 @@
+{
+  "name": "design",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "devDependencies": {
+    "simple-icons": "^16.41.0"
+  },
+  "dependencies": {
+    "fontkit": "^2.0.4"
+  }
+}
